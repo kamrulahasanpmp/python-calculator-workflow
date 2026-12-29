@@ -22,7 +22,15 @@ def divide(a: float, b: float) -> float:
 
 
 def power(a: float, b: float) -> float:
-    return a ** b
+    try:
+        result = a ** b
+    except ZeroDivisionError:
+        raise ValueError("Cannot raise zero to a negative power") from None
+    except OverflowError:
+        raise ValueError("Result is too large") from None
+    if isinstance(result, complex):
+        raise ValueError("Result is not a real number")
+    return result
 
 
 def modulo(a: float, b: float) -> float:
