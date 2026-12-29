@@ -20,6 +20,16 @@ class CalculatorTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             calculator.divide(1, 0)
 
+    def test_power(self):
+        self.assertEqual(calculator.power(2, 3), 8)
+
+    def test_modulo(self):
+        self.assertEqual(calculator.modulo(10, 3), 1)
+
+    def test_modulo_by_zero(self):
+        with self.assertRaises(ValueError):
+            calculator.modulo(1, 0)
+
 
 if __name__ == "__main__":
     unittest.main()
