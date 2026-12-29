@@ -11,7 +11,8 @@ python calculator.py add 2 3        # 5.0
 python calculator.py divide 10 4    # 2.5
 ```
 
-Supported operations: `add`, `subtract`, `multiply`, `divide`.
+Supported operations: `add`, `subtract`, `multiply`, `divide`, `power`,
+`modulo`.
 
 ## Tests
 
